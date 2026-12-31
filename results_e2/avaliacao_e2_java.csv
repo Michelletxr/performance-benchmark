@@ -1,0 +1,31 @@
+repositorio,aprovado_E2,erro,1_docker_encontrado,arquivos_docker,2_lockfile_encontrado,arquivos_lockfile,3_toolchain_definida,arquivos_toolchain,4_sem_gpu,5_sem_credenciais_explicitas,alerta_servicos_compose
+iam-alamgir/spring-boot-starter-java,False,,False,,False,,False,,True,True,
+ElieIssa2005/POLYFINITE,False,,False,,False,,False,,True,True,
+saritay13/notification-service,False,,True,src/main/resources/docker-compose.yml,False,,True,,True,True,kafka
+https://api.github.com/repos/DecideClaro/Vocatio-backend,False,404 Client Error: Not Found for url: https://api.github.com/repos/DecideClaro/Vocatio-backend,False,,False,,False,,False,False,
+stuing/agentDemo,False,,False,,False,,False,,True,True,
+PfandAhter/modernbank-authentication-service,False,,True,Dockerfile,False,,True,,True,True,
+DerGamer009/ServerCreate,False,,False,,False,,False,,True,True,
+akkhil2012/AIDataPipelineForProductLeaders,True,,True,CompleteDataPipeline/data-platform-springboot-microservices/datadeduplication-service/Dockerfile; CompleteDataPipeline/data-platform-springboot-microservices/dataingestion-service/Dockerfile; CompleteDataPipeline/data-platform-springboot-microservices/datalineage-service/Dockerfile; CompleteDataPipeline/data-platform-springboot-microservices/dataquality-service/Dockerfile; CompleteDataPipeline/data-platform-springboot-microservices/docker-compose.yml,True,CompleteDataPipeline/data-platform-springboot-microservices/dataingestion-service/DataIngestionFastAPI/requirements.txt; CompleteDataPipeline/data-platform-springboot-microservices/ui/requirements.txt,True,,True,True,
+nauthizfehuomega/sorcery-age-kaisenfriendbasic,False,,False,,False,,False,,True,True,
+terrymods/RealEstate,False,,False,,False,,False,,True,True,
+bupt-Lucy/seckill-monorepo,False,,True,infra/docker-compose.yml,False,,True,,True,False,mysql; rabbitmq; redis
+OnkelGPT/TikTakToe-Java,False,,False,,False,,False,,True,True,
+openspace-inc/OpenSpace,False,,False,,False,,False,,True,True,
+TotallyNotLethal/hookdapp,False,,False,,True,package-lock.json,False,,True,True,
+ALOC-UOS/aloc-backend-v1,False,,True,Dockerfile,False,,True,,True,True,
+anselmo-arantes/flows,False,,True,Dockerfile,False,,True,,True,True,
+pereiravinao/appointment-stream,False,,True,docker-compose.yml,False,,True,,True,False,mongodb; postgres; rabbitmq
+jg23bw/panier-client,False,,False,,False,,False,,True,True,
+MictlanTechnologies/ECONOMIX_ANDROID_WITH_CODEX,False,,False,,False,,False,,True,True,
+AY2526S1-CS2103T-F09-4/tp,False,,False,,True,docs/Gemfile.lock; docs/package-lock.json,False,,True,True,
+opendataloader-project/opendataloader-pdf,False,,False,,True,examples/python/batch/requirements.txt; examples/python/rag/requirements.txt; node/opendataloader-pdf/pnpm-lock.yaml; python/opendataloader-pdf-mcp/uv.lock; python/opendataloader-pdf/uv.lock,False,,True,True,
+jeniaxhd/PomodoroTastManager,False,,True,docker-compose.yml,False,,True,,True,False,mysql
+opsach/SafeMenu-API,False,,True,Dockerfile; docker-compose.yml,False,,True,,True,False,postgres
+testcontainers/testcontainers-java,True,,True,.devcontainer/devcontainer.json; core/src/test/resources/Dockerfile; core/src/test/resources/compose-build-test/Dockerfile; core/src/test/resources/compose-build-test/docker-compose.yml; core/src/test/resources/compose-dockerfile/Dockerfile; core/src/test/resources/compose-file-copy-inclusions/Dockerfile; core/src/test/resources/compose-v2-build-test/Dockerfile; core/src/test/resources/compose-v2-build-test/docker-compose.yml; core/src/test/resources/dockerfile-build-invalid/Dockerfile; core/src/test/resources/dockerfile-build-test/Dockerfile; core/src/test/resources/health-wait-strategy-dockerfile/Dockerfile; core/src/test/resources/https-wait-strategy-dockerfile/Dockerfile; core/src/test/resources/mappable-dockerfile/Dockerfile; docker-compose.yml; modules/junit-jupiter/src/test/resources/docker-compose.yml; modules/spock/src/test/resources/docker-compose.yml,True,requirements.txt,True,.sdkmanrc,True,True,postgres; redis
+AbaSheger/quote-to-trade-portal,False,,True,backend/Dockerfile; docker-compose.yml; frontend/Dockerfile,True,frontend/package-lock.json,True,.sdkmanrc,True,False,postgres
+vidhij9/Recommendation-System,False,,False,,False,,False,,True,True,
+rremix1984/chess,False,,True,Dockerfile,False,,True,,True,True,
+IlyaAbramychev/Springboot-User-System,False,,False,,False,,False,,True,True,
+rafacamppos/projeto-pessoal,False,,False,,False,,False,,True,True,
+SSail02/Hello,False,,False,,False,,False,,True,True,

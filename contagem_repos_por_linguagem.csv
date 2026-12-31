@@ -1,0 +1,428 @@
+linguagem,total_repositorios,percentual
+TypeScript,186446,19.48
+Python,181579,18.97
+Sem linguagem,126580,13.22
+JavaScript,112767,11.78
+HTML,78250,8.17
+Java,27677,2.89
+C#,24638,2.57
+Go,24098,2.52
+Rust,19534,2.04
+C++,18377,1.92
+PHP,17459,1.82
+Shell,16460,1.72
+Jupyter Notebook,15593,1.63
+CSS,11960,1.25
+C,10252,1.07
+Kotlin,9757,1.02
+Swift,8471,0.88
+Dart,8234,0.86
+Vue,6016,0.63
+Ruby,4249,0.44
+Lua,3645,0.38
+Astro,3504,0.37
+PowerShell,2695,0.28
+R,2590,0.27
+HCL,2488,0.26
+Svelte,2024,0.21
+MDX,1826,0.19
+Blade,1652,0.17
+SCSS,1644,0.17
+Dockerfile,1599,0.17
+TeX,1426,0.15
+Makefile,1279,0.13
+Julia,1177,0.12
+GDScript,1173,0.12
+Nix,929,0.1
+Elixir,925,0.1
+Solidity,853,0.09
+MATLAB,761,0.08
+Scala,650,0.07
+EJS,489,0.05
+Zig,452,0.05
+PLpgSQL,450,0.05
+Jinja,428,0.04
+Liquid,424,0.04
+Assembly,405,0.04
+Haskell,403,0.04
+Perl,403,0.04
+Objective-C,391,0.04
+Go Template,355,0.04
+Bicep,349,0.04
+Batchfile,286,0.03
+Clojure,285,0.03
+Verilog,282,0.03
+Emacs Lisp,276,0.03
+CMake,265,0.03
+Fortran,251,0.03
+ShaderLab,251,0.03
+TSQL,247,0.03
+F#,234,0.02
+QML,227,0.02
+Vim Script,224,0.02
+Lean,219,0.02
+Groovy,207,0.02
+Pascal,201,0.02
+MQL5,192,0.02
+OCaml,185,0.02
+SystemVerilog,168,0.02
+SourcePawn,165,0.02
+Cuda,163,0.02
+Nunjucks,163,0.02
+Hack,161,0.02
+Visual Basic .NET,157,0.02
+Roff,156,0.02
+Rich Text Format,152,0.02
+Smarty,146,0.02
+Markdown,139,0.01
+Apex,138,0.01
+MoonBit,136,0.01
+VBA,135,0.01
+Typst,135,0.01
+Nextflow,123,0.01
+GLSL,122,0.01
+Just,117,0.01
+Starlark,109,0.01
+Luau,107,0.01
+AutoHotkey,102,0.01
+Handlebars,101,0.01
+LLVM,99,0.01
+VHDL,97,0.01
+Common Lisp,94,0.01
+Erlang,90,0.01
+Mustache,88,0.01
+Twig,84,0.01
+Crystal,84,0.01
+XSLT,81,0.01
+Scheme,79,0.01
+Smali,75,0.01
+YAML,73,0.01
+Nim,72,0.01
+Prolog,71,0.01
+Mermaid,69,0.01
+mcfunction,65,0.01
+ABAP,65,0.01
+OpenSCAD,64,0.01
+Move,63,0.01
+G-code,58,0.01
+Wolfram Language,56,0.01
+Elm,55,0.01
+AL,55,0.01
+Gherkin,55,0.01
+COBOL,54,0.01
+Processing,54,0.01
+Mathematica,54,0.01
+Tcl,53,0.01
+ASP.NET,51,0.01
+Gleam,51,0.01
+Less,47,0.0
+PLSQL,46,0.0
+Game Maker Language,44,0.0
+BitBake,42,0.0
+Ren'Py,41,0.0
+Stata,41,0.0
+Cairo,40,0.0
+AMPL,40,0.0
+Visual Basic 6.0,39,0.0
+MQL4,38,0.0
+1C Enterprise,37,0.0
+Nushell,37,0.0
+Haxe,36,0.0
+DM,35,0.0
+RobotFramework,35,0.0
+Monkey C,34,0.0
+Pug,34,0.0
+Logos,33,0.0
+PostScript,33,0.0
+D,31,0.0
+CoffeeScript,31,0.0
+Racket,31,0.0
+Objective-C++,30,0.0
+Pawn,30,0.0
+ColdFusion,29,0.0
+ActionScript,29,0.0
+Cython,28,0.0
+SQF,28,0.0
+Smalltalk,27,0.0
+ReScript,25,0.0
+Mojo,24,0.0
+Rocq Prover,24,0.0
+MLIR,22,0.0
+Open Policy Agent,22,0.0
+VBScript,21,0.0
+WebAssembly,21,0.0
+Odin,21,0.0
+Ballerina,21,0.0
+Stylus,20,0.0
+FreeMarker,20,0.0
+TypeSpec,20,0.0
+Tree-sitter Query,20,0.0
+Ada,20,0.0
+JSON,18,0.0
+Jsonnet,18,0.0
+AppleScript,18,0.0
+BibTeX Style,18,0.0
+CodeQL,18,0.0
+GAP,17,0.0
+ASL,17,0.0
+Brightscript,17,0.0
+HLSL,17,0.0
+PureScript,17,0.0
+Standard ML,17,0.0
+KCL,17,0.0
+SuperCollider,16,0.0
+xBase,16,0.0
+V,16,0.0
+Classic ASP,16,0.0
+LiveScript,15,0.0
+YARA,15,0.0
+Motoko,15,0.0
+RouterOS Script,15,0.0
+LabVIEW,15,0.0
+PureBasic,15,0.0
+Cadence,15,0.0
+Vala,15,0.0
+Yacc,14,0.0
+AGS Script,14,0.0
+SAS,14,0.0
+Inno Setup,13,0.0
+Sass,13,0.0
+WDL,13,0.0
+Raku,13,0.0
+Puppet,12,0.0
+Clarity,12,0.0
+Eiffel,11,0.0
+Idris,11,0.0
+Max,11,0.0
+Cypher,11,0.0
+NSIS,11,0.0
+DIGITAL Command Language,10,0.0
+Agda,10,0.0
+CAP CDS,10,0.0
+SWIG,10,0.0
+reStructuredText,10,0.0
+RPGLE,10,0.0
+ANTLR,10,0.0
+GSC,10,0.0
+Fluent,9,0.0
+OpenEdge ABL,9,0.0
+AutoIt,9,0.0
+Metal,9,0.0
+Matlab,9,0.0
+Lasso,9,0.0
+Bru,9,0.0
+XQuery,8,0.0
+M,8,0.0
+Gnuplot,8,0.0
+CUE,8,0.0
+Noir,8,0.0
+Dhall,8,0.0
+mdsvex,7,0.0
+Red,7,0.0
+PDDL,7,0.0
+Smithy,7,0.0
+Scilab,7,0.0
+Circom,7,0.0
+Modelica,7,0.0
+nesC,7,0.0
+TLA,7,0.0
+templ,7,0.0
+Slim,7,0.0
+SQL,7,0.0
+RAML,7,0.0
+D2,7,0.0
+Linear Programming,7,0.0
+GAMS,7,0.0
+Answer Set Programming,6,0.0
+QuakeC,6,0.0
+LookML,6,0.0
+Io,6,0.0
+Arduino,6,0.0
+Awk,6,0.0
+Jac,6,0.0
+Procfile,6,0.0
+Rebol,6,0.0
+LSL,6,0.0
+Vim Snippet,6,0.0
+QuickBASIC,6,0.0
+Adblock Filter List,6,0.0
+RenderScript,5,0.0
+ZAP,5,0.0
+BrighterScript,5,0.0
+Visual Basic,5,0.0
+4D,5,0.0
+ImageJ Macro,5,0.0
+Lex,5,0.0
+Squirrel,5,0.0
+Riot,5,0.0
+Vim script,5,0.0
+mIRC Script,5,0.0
+SMT,5,0.0
+LilyPond,5,0.0
+Cooklang,5,0.0
+Reason,5,0.0
+Fennel,5,0.0
+CQL,4,0.0
+Stan,4,0.0
+Slint,4,0.0
+API Blueprint,4,0.0
+Xojo,4,0.0
+MAXScript,4,0.0
+ObjectScript,4,0.0
+Leo,4,0.0
+SaltStack,4,0.0
+Slang,4,0.0
+BASIC,4,0.0
+NWScript,4,0.0
+Objective-J,4,0.0
+Brainfuck,4,0.0
+OpenQASM,4,0.0
+UnrealScript,4,0.0
+kvlang,4,0.0
+ZIL,4,0.0
+Cangjie,4,0.0
+F*,4,0.0
+Pkl,4,0.0
+Bikeshed,4,0.0
+Limbo,4,0.0
+sed,4,0.0
+Papyrus,3,0.0
+Ink,3,0.0
+XML,3,0.0
+Wikitext,3,0.0
+Teal,3,0.0
+B4X,3,0.0
+AngelScript,3,0.0
+Rascal,3,0.0
+Mathematical Programming System,3,0.0
+Isabelle,3,0.0
+HiveQL,3,0.0
+Xtend,3,0.0
+Hy,3,0.0
+Antlers,3,0.0
+M4,3,0.0
+Untyped Plutus Core,3,0.0
+Modula-2,3,0.0
+NetLogo,3,0.0
+Janet,3,0.0
+VimL,3,0.0
+Component Pascal,3,0.0
+Macaulay2,3,0.0
+Portugol,3,0.0
+Haml,3,0.0
+hoon,3,0.0
+VCL,3,0.0
+WGSL,3,0.0
+Pony,3,0.0
+RPM Spec,3,0.0
+REXX,3,0.0
+BlitzBasic,2,0.0
+PowerBuilder,2,0.0
+JSON5,2,0.0
+GAML,2,0.0
+Common Workflow Language,2,0.0
+Linker Script,2,0.0
+Forth,2,0.0
+HolyC,2,0.0
+Augeas,2,0.0
+IGOR Pro,2,0.0
+Boogie,2,0.0
+GDShader,2,0.0
+ASP,2,0.0
+QMake,2,0.0
+Aiken,2,0.0
+Alloy,2,0.0
+KFramework,2,0.0
+Latte,2,0.0
+PEG.js,2,0.0
+Sieve,2,0.0
+BlitzMax,2,0.0
+ATS,2,0.0
+POV-Ray SDL,2,0.0
+ChucK,2,0.0
+Vyper,2,0.0
+KakouneScript,2,0.0
+StringTemplate,2,0.0
+Hurl,2,0.0
+RPC,2,0.0
+FLUX,2,0.0
+Bluespec,2,0.0
+Genero 4gl,2,0.0
+IDL,2,0.0
+KerboScript,2,0.0
+Xonsh,2,0.0
+Csound Document,2,0.0
+Sage,2,0.0
+Beef,1,0.0
+YASnippet,1,0.0
+CartoCSS,1,0.0
+DenizenScript,1,0.0
+Kit,1,0.0
+Kaitai Struct,1,0.0
+Org,1,0.0
+NMODL,1,0.0
+Tact,1,0.0
+Turtle,1,0.0
+JCL,1,0.0
+Earthly,1,0.0
+Edge,1,0.0
+Vento,1,0.0
+DataWeave,1,0.0
+Nasal,1,0.0
+SQLPL,1,0.0
+FORTRAN,1,0.0
+Jai,1,0.0
+OMNeT++ MSG,1,0.0
+LFE,1,0.0
+Koka,1,0.0
+Csound Score,1,0.0
+NewLisp,1,0.0
+Berry,1,0.0
+q,1,0.0
+Mint,1,0.0
+EmberScript,1,0.0
+BQN,1,0.0
+Clarion,1,0.0
+Flix,1,0.0
+Pyret,1,0.0
+Befunge,1,0.0
+HyPhy,1,0.0
+Nickel,1,0.0
+AsciiDoc,1,0.0
+Xmake,1,0.0
+Wren,1,0.0
+Zimpl,1,0.0
+Meson,1,0.0
+ZenScript,1,0.0
+APL,1,0.0
+SVG,1,0.0
+Volt,1,0.0
+Zeek,1,0.0
+RMarkdown,1,0.0
+Asymptote,1,0.0
+jq,1,0.0
+Nginx,1,0.0
+Cirru,1,0.0
+Arc,1,0.0
+Glyph,1,0.0
+Roc,1,0.0
+MiniZinc,1,0.0
+NASL,1,0.0
+Q#,1,0.0
+J,1,0.0
+GDB,1,0.0
+MoonScript,1,0.0
+JetBrains MPS,1,0.0
+XC,1,0.0
+CSV,1,0.0
+Redcode,1,0.0
+CLIPS,1,0.0
+AIDL,1,0.0
+Dafny,1,0.0
+ECL,1,0.0
+Futhark,1,0.0
+Wollok,1,0.0
+NCL,1,0.0
+KiCad Layout,1,0.0
+mupad,1,0.0
+Thrift,1,0.0

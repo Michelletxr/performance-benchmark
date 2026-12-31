@@ -1,0 +1,31 @@
+repositorio,aprovado_E2,erro,1_docker_encontrado,arquivos_docker,2_lockfile_encontrado,arquivos_lockfile,3_toolchain_definida,arquivos_toolchain,4_sem_gpu,5_sem_credenciais_explicitas,alerta_servicos_compose
+Nouments/plateforme2,False,,False,,True,backend/go.sum; frontend/package-lock.json,True,backend/go.mod,True,True,
+compdani/listmonk,False,,True,.devcontainer/devcontainer.json; Dockerfile; dev/docker-compose.yml; docker-compose.yml,True,docs/docs/requirements.txt; frontend/email-builder/yarn.lock; frontend/yarn.lock; go.sum,True,go.mod,True,False,postgres
+srinivasmd/picoclaw,True,,True,Dockerfile; Dockerfile.goreleaser; docker-compose.yml,True,go.sum,True,go.mod,True,True,
+VioletAir5/MessageSender,False,,True,Dockerfile; docker-compose.yml,True,go.sum,True,go.mod,True,False,mysql
+syedazeez337/ycpull,False,,False,,True,go.sum,True,go.mod,True,True,
+nduyhai/valjean,True,,True,Dockerfile,True,go.sum,True,go.mod,True,True,
+elvan11/env-edit,True,,True,Dockerfile,True,go.sum,True,go.mod,True,True,
+scottlz0310/Mcp-Docker,False,,True,docker-compose.yml,True,go.sum,True,go.mod,True,False,
+gercenioxsilva/tupi-fintech,False,,True,Dockerfile; docker-compose.yml,False,,True,go.mod,True,False,postgres
+z0link/terraform-provider-stepca,False,,False,,True,go.sum,True,go.mod,True,True,
+bmbbms/copaw-api,False,,False,,True,go.sum,True,go.mod,True,True,
+cardinalhq/oteltools,False,,False,,True,go.sum; tools/go.sum,True,go.mod; tools/go.mod,True,True,
+shubhangv68/esbulk,False,,True,docker-compose.yml,False,,True,go.mod,True,True,elasticsearch
+https://api.github.com/repos/JVG314/build_pokedex_go,False,404 Client Error: Not Found for url: https://api.github.com/repos/JVG314/build_pokedex_go,False,,False,,False,,False,False,
+gerrymiller/steampipe-plugin-qbo,False,,False,,True,go.sum,True,go.mod,True,True,
+mattthewong/vox,False,,False,,True,go.sum,True,go.mod,True,True,
+tmeckel/coredns-finalizer,False,,False,,True,go.sum,True,go.mod,True,True,
+eyal-rounds/opkg_go,False,,False,,False,,True,go.mod,True,True,
+cirruslabs/omni-cache,False,,False,,True,go.sum,True,go.mod,True,True,
+iwizsophy/mcp-notify,False,,False,,True,go.sum,True,go.mod,True,True,
+elementary-particles-Man/MagiSystem_RFC,False,,False,,False,,False,,True,True,
+aakashagg/k8s-mend,True,,True,.devcontainer/devcontainer.json; Dockerfile,True,ai-service/go.sum; go.sum,True,ai-service/go.mod; go.mod,True,True,
+aenternal/biophilia,False,,True,env/local/docker/Dockerfile; env/local/docker/docker-compose.yml,True,go.sum,True,go.mod,True,False,postgres; redis
+xssnick/raptorq,False,,False,,False,,True,go.mod,True,True,
+ang083ntu2/igcseinterpreter,False,,False,,False,,True,go.mod,True,True,
+DRAGONUber/EchoArb,False,,True,analysis/Dockerfile; docker-compose.dev.yml; docker-compose.yml; frontend/Dockerfile; ingestor/Dockerfile,True,analysis/requirements.txt; frontend/package-lock.json; ingestor/go.sum,True,ingestor/go.mod,True,False,postgres; redis
+sixChar/test-scheduler,False,,False,,True,go.sum,True,go.mod,True,True,
+AsheeHuang/dolt,True,,True,docker/Dockerfile,True,.github/actions/ses-email-action/package-lock.json; go/gen/proto/dolt/services/eventsapi/go.sum; go/go.sum; integration-tests/go-sql-server-driver/go.sum; integration-tests/mysql-client-tests/go-mysql/go.sum,True,go/gen/proto/dolt/services/eventsapi/go.mod; go/go.mod; integration-tests/go-sql-server-driver/go.mod; integration-tests/mysql-client-tests/go-mysql/go.mod; integration-tests/mysql-client-tests/go/go.mod; integration-tests/mysql-client-tests/rust/rust-toolchain.toml; integration-tests/transactions/go.mod,True,True,
+fkautz/serve,True,,True,Dockerfile,True,go.sum,True,go.mod,True,True,
+lovitus/frp,False,,False,,True,go.sum; web/package-lock.json,True,go.mod,True,True,
